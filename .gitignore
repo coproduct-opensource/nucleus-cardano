@@ -1,0 +1,4 @@
+# Build artifacts
+cardano/build/
+formal/.lake/
+**/.DS_Store
